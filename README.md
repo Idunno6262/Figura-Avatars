@@ -1,2 +1,2 @@
 # Figura-Avatars
-Avatars made fo rthe Figura Minecraft mod
+Avatars made for the Figura Minecraft mod
