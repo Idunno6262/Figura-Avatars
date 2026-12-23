@@ -1,0 +1,11 @@
+{
+"name" : "Aya Shameimaru",
+"description" : "Aya from the Touhou Project series. \nFirst appeared in: Bohemian Archive in Japanese Red\nCustom Item:\n•Fan over swords\n•Camera over spyglass",
+"authors" : [
+	"Idunno",
+	"Scripts Used:",
+    "EZAnims https://github.com/JimmyHelp/JimmyAnims",
+    "GSAnimBlend https://github.com/GrandpaScout/GSAnimBlend"
+],
+"color" : "#9b857b"
+}

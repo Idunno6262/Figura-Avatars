@@ -1,0 +1,13 @@
+{
+  "name": "Kelpie",
+  "description": "Entry for the 2026 Figura avatar contest\nTheme: Aquatic\n\nThe kelpie, a water spirit that takes the form of a horse or human to drown its victims...\n\nCustom Items:\n • Sword\n • Shield\n • Armor\n • Elytra\n • Tools",
+  "authors": [
+    "Idunno",
+    "Scripts Used:",
+    "JimmyAnims & Extras https://github.com/JimmyHelp/JimmyAnims",
+    "GSAnimBlend https://github.com/GrandpaScout/GSAnimBlend",
+    "KattAmror https://github.com/KitCat962/Figura-KattArmor"
+  ],
+  "color": "#608e5e",
+  "version": "0.1.5"
+}

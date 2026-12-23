@@ -1,0 +1,11 @@
+{
+"name" : "Remilia Scarlet",
+"description" : "Remilia from the Touhou Project series. \nFirst appeared in: Touhou 6 - Embodiment of Scarlet Devil\nCustom Item:\n•Spear over trident",
+"authors" : [
+	"Idunno",
+	"Scripts Used:",
+    "EZAnims https://github.com/JimmyHelp/JimmyAnims",
+    "GSAnimBlend https://github.com/GrandpaScout/GSAnimBlend"
+],
+"color" : "#cbd0ee"
+}

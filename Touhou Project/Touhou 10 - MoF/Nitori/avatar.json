@@ -1,0 +1,11 @@
+{
+"name" : "Nitori Kawashiro",
+"description" : "Nitori from the Touhou Project series. \nFirst appeared in: Touhou 10 - Mountain of Faith",
+"authors" : [
+	"Idunno",
+	"Scripts Used:",
+    "EZAnims https://github.com/JimmyHelp/JimmyAnims",
+    "GSAnimBlend https://github.com/GrandpaScout/GSAnimBlend"
+],
+"color" : "#8bd5d8"
+}

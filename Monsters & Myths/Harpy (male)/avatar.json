@@ -1,0 +1,13 @@
+{
+  "name": "Harpy (male)",
+  "description": "A harpy I guess. A male version of the other avatar.",
+  "authors": [
+    "Idunno",
+    "Scripts Used:",
+    "JimmyAnims https://github.com/JimmyHelp/JimmyAnims",
+    "GSAnimBlend https://github.com/GrandpaScout/GSAnimBlend",
+    "KattArmor https://github.com/KitCat962/Figura-KattArmor"
+  ],
+  "color": "#d3703b",
+  "version": "0.1.5"
+}

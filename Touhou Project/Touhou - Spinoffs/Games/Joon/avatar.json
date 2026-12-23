@@ -1,0 +1,11 @@
+{
+"name" : "Joon Yorigami",
+"description" : "Joon from the Touhou Project series. \nFirst appeared in: Touhou 15.5 - Antinomy of Common Flowers",
+"authors" : [
+	"Idunno",
+	"Scripts Used:",
+    "EZAnims https://github.com/JimmyHelp/JimmyAnims",
+    "GSAnimBlend https://github.com/GrandpaScout/GSAnimBlend"
+],
+"color" : "#ae5aea"
+}

@@ -1,0 +1,11 @@
+{
+"name" : "Sumireko Usami",
+"description" : "Sumireko from the Touhou Project series. \nFirst appeared in: Touhou 14.5 - Urban Legend in Limbo\nCustom Item:\n•Phone over spyglass",
+"authors" : [
+	"Idunno",
+	"Scripts Used:",
+    "EZAnims https://github.com/JimmyHelp/JimmyAnims",
+    "GSAnimBlend https://github.com/GrandpaScout/GSAnimBlend"
+],
+"color" : "#b76ac0"
+}

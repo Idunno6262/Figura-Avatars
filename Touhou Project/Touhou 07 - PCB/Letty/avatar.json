@@ -1,0 +1,11 @@
+{
+"name" : "Letty Whiterock",
+"description" : "Letty from the Touhou Project series. \nFirst appeared in: Touhou 7 - Perfect Cherry Blossom",
+"authors" : [
+	"Idunno",
+	"Scripts Used:",
+    "EZAnims https://github.com/JimmyHelp/JimmyAnims",
+    "GSAnimBlend https://github.com/GrandpaScout/GSAnimBlend"
+],
+"color" : "#d3c7e6"
+}

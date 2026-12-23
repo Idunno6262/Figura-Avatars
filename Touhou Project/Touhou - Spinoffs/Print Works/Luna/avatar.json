@@ -1,0 +1,11 @@
+{
+"name" : "Luna Child",
+"description" : "Luna from the Touhou Project series. \nFirst appeared in: Eastern and Little Nature Deity",
+"authors" : [
+	"Idunno",
+	"Scripts Used:",
+    "EZAnims https://github.com/JimmyHelp/JimmyAnims",
+    "GSAnimBlend https://github.com/GrandpaScout/GSAnimBlend"
+],
+"color" : "#faf4ef"
+}

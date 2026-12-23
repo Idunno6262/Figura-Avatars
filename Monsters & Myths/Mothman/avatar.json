@@ -1,0 +1,13 @@
+{
+  "name": "Mothman",
+  "description": "That one cryptid. Has six different skins.",
+  "authors": [
+    "Idunno",
+    "",
+    "Scripts used:",
+    "GSAnimBlend by GrandpaScout",
+    "JimmyAnims by Jimmy"
+  ],
+  "color": "#ff0000",
+  "version": "0.1.5"
+}

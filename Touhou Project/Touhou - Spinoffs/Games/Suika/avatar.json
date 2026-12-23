@@ -1,0 +1,11 @@
+{
+"name" : "Suika Ibuki",
+"description" : "Suika from the Touhou Project series. \nFirst appeared in: Touhou 7.5 - Immaterial and Missing Power\nCustom Item:\n•Bottle over bottles",
+"authors" : [
+	"Idunno",
+	"Scripts Used:",
+    "EZAnims https://github.com/JimmyHelp/JimmyAnims",
+    "GSAnimBlend https://github.com/GrandpaScout/GSAnimBlend"
+],
+"color" : "#e4904a"
+}

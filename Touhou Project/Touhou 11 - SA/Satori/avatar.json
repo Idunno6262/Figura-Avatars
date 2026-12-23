@@ -1,0 +1,11 @@
+{
+"name" : "Satori Komeiji",
+"description" : "Satori from the Touhou Project series. \nFirst appeared in: Touhou 11 - Subterranean Animism",
+"authors" : [
+	"Idunno",
+	"Scripts Used:",
+    "EZAnims https://github.com/JimmyHelp/JimmyAnims",
+    "GSAnimBlend https://github.com/GrandpaScout/GSAnimBlend"
+],
+"color" : "#ffece6"
+}

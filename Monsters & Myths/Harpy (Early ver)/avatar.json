@@ -1,0 +1,14 @@
+{
+  "name": "Harpy",
+  "description": "A Harpy, mostly based on the ones from Bravely Second.\nThis is an earlier version that I scrapped.\nFeather and skin colors are customizable.\nComes with custom armor textures.",
+  "authors": [
+    "Idunno",
+    "",
+    "Scripts used:",
+    "GSAnimBlend by GrandpaScout",
+    "JimmyAnims by Jimmy"
+  ],
+  "version": "0.1.5b",
+  "color": "#d7eb79"
+  
+}

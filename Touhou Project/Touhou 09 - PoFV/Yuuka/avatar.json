@@ -1,0 +1,11 @@
+{
+"name" : "Yuuka Kazami",
+"description" : "Yuuka from the Touhou Project series. \nFirst appeared in: Touhou 4 - Lotus Land Story\nCustom Item:\n•Umbrella over shield",
+"authors" : [
+	"Idunno",
+	"Scripts Used:",
+    "EZAnims https://github.com/JimmyHelp/JimmyAnims",
+    "GSAnimBlend https://github.com/GrandpaScout/GSAnimBlend"
+],
+"color" : "#81b875"
+}

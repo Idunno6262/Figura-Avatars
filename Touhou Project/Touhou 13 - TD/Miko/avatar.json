@@ -1,0 +1,11 @@
+{
+"name" : "Toyosatomimi no Miko",
+"description" : "Miko from the Touhou Project series. \nFirst appeared in: Touhou 13 - Ten Desires\nCustom Item:\n•Shaku over swords",
+"authors" : [
+	"Idunno",
+	"Scripts Used:",
+    "EZAnims https://github.com/JimmyHelp/JimmyAnims",
+    "GSAnimBlend https://github.com/GrandpaScout/GSAnimBlend"
+],
+"color" : "#cfdadc"
+}

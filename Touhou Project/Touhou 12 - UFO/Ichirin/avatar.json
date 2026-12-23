@@ -1,0 +1,12 @@
+{
+"name" : "Ichirin Kumoi",
+"description" : "Ichirin from the Touhou Project series. \nFirst appeared in: Touhou 12 - Undefined Fantastic Object\nCustom Items:\n•Ring over swords",
+"authors" : [
+	"Idunno",
+	"Scripts Used:",
+    "EZAnims https://github.com/JimmyHelp/JimmyAnims",
+    "GSAnimBlend https://github.com/GrandpaScout/GSAnimBlend",
+    "Toon Shader https://github.com/ChloeSpacedOut/figura-toon-shader/tree/main"
+],
+"color" : "#5f5da1"
+}

@@ -1,0 +1,11 @@
+{
+"name" : "Reimu Hakurei",
+"description" : "Reimu from the Touhou Project series. \nFirst appeared in: Touhou 1 - Highly Responsive to Prayers\nCustom Item:\n•Gohei over swords",
+"authors" : [
+	"Idunno",
+	"Scripts Used:",
+    "EZAnims https://github.com/JimmyHelp/JimmyAnims",
+    "GSAnimBlend https://github.com/GrandpaScout/GSAnimBlend"
+],
+"color" : "#d1112e"
+}

@@ -1,0 +1,11 @@
+{
+"name" : "Medicine Melancholy",
+"description" : "Medicine from the Touhou Project series. \nFirst appeared in: Touhou 9 - Phantasmagoria of Flower View",
+"authors" : [
+	"Idunno",
+	"Scripts Used:",
+    "EZAnims https://github.com/JimmyHelp/JimmyAnims",
+    "GSAnimBlend https://github.com/GrandpaScout/GSAnimBlend"
+],
+"color" : "#c7283e"
+}

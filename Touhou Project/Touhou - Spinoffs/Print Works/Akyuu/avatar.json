@@ -1,0 +1,11 @@
+{
+"name" : "Hieda no Akyuu",
+"description" : "Akyuu from the Touhou Project series. \nFirst appeared in: Akyuu's Untouched Score",
+"authors" : [
+	"Idunno",
+	"Scripts Used:",
+    "EZAnims https://github.com/JimmyHelp/JimmyAnims",
+    "GSAnimBlend https://github.com/GrandpaScout/GSAnimBlend"
+],
+"color" : "#9276b5"
+}

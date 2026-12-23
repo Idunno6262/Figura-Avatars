@@ -1,0 +1,11 @@
+{
+"name" : "Sakuya Izayoi",
+"description" : "Sakuya from the Touhou Project series. \nFirst appeared in: Touhou 6 - Embodiment of Scarlet Devil\nCustom Item:\n•Knife over trident",
+"authors" : [
+	"Idunno",
+	"Scripts Used:",
+    "EZAnims https://github.com/JimmyHelp/JimmyAnims",
+    "GSAnimBlend https://github.com/GrandpaScout/GSAnimBlend"
+],
+"color" : "#c1bbcd"
+}

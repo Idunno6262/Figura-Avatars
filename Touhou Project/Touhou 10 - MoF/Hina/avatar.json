@@ -1,0 +1,11 @@
+{
+"name" : "Hina Kagiyama",
+"description" : "Hina from the Touhou Project series. \nFirst appeared in: Touhou 10 - Mountain of Faith",
+"authors" : [
+	"Idunno",
+	"Scripts Used:",
+    "EZAnims https://github.com/JimmyHelp/JimmyAnims",
+    "GSAnimBlend https://github.com/GrandpaScout/GSAnimBlend"
+],
+"color" : "#6abca1"
+}

@@ -1,0 +1,11 @@
+{
+"name" : "Iku Nagae",
+"description" : "Iku from the Touhou Project series. \nFirst appeared in: Touhou 10.5 - Scarlet Weather Rhapsody",
+"authors" : [
+	"Idunno",
+	"Scripts Used:",
+    "EZAnims https://github.com/JimmyHelp/JimmyAnims",
+    "GSAnimBlend https://github.com/GrandpaScout/GSAnimBlend"
+],
+"color" : "#6968bb"
+}

@@ -1,0 +1,11 @@
+{
+"name" : "Tewi Inaba",
+"description" : "Tewi from the Touhou Project series. \nFirst appeared in: Touhou 8 - Imperishable Night",
+"authors" : [
+	"Idunno",
+	"Scripts Used:",
+    "EZAnims https://github.com/JimmyHelp/JimmyAnims",
+    "GSAnimBlend https://github.com/GrandpaScout/GSAnimBlend"
+],
+"color" : "#ef9aa8"
+}

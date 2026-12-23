@@ -1,0 +1,11 @@
+{
+"name" : "Reisen Udongein Inaba",
+"description" : "Reisen from the Touhou Project series. \nFirst appeared in: Touhou 8 - Imperishable Night\nCustom Item:\n•Gun over crossbow",
+"authors" : [
+	"Idunno",
+	"Scripts Used:",
+    "EZAnims https://github.com/JimmyHelp/JimmyAnims",
+    "GSAnimBlend https://github.com/GrandpaScout/GSAnimBlend"
+],
+"color" : "#edc9eb"
+}

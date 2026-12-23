@@ -1,0 +1,11 @@
+{
+"name" : "Eirin Yagokoro",
+"description" : "Eirin from the Touhou Project series. \nFirst appeared in: Touhou 8 - Imperishable Night\nCustom Item:\n•Bow over bow",
+"authors" : [
+	"Idunno",
+	"Scripts Used:",
+    "EZAnims https://github.com/JimmyHelp/JimmyAnims",
+    "GSAnimBlend https://github.com/GrandpaScout/GSAnimBlend"
+],
+"color" : "#bbacba"
+}

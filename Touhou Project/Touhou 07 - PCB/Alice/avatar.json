@@ -1,0 +1,11 @@
+{
+"name" : "Alice Margatroid",
+"description" : "Alice from the Touhou Project series. \nFirst appeared in: Touhou 5 - Mystic Square\nCustom Item:\n•Grimoire over books",
+"authors" : [
+	"Idunno",
+	"Scripts Used:",
+    "EZAnims https://github.com/JimmyHelp/JimmyAnims",
+    "GSAnimBlend https://github.com/GrandpaScout/GSAnimBlend"
+],
+"color" : "#6f9fc7"
+}

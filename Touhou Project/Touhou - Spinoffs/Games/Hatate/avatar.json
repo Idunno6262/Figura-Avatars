@@ -1,0 +1,11 @@
+{
+"name" : "Hatate Himekaidou",
+"description" : "Hatate from the Touhou Project series. \nFirst appeared in: Touhou 12.5 - Double Spoiler\nCustom Item:\n•Phone over spyglass",
+"authors" : [
+	"Idunno",
+	"Scripts Used:",
+    "EZAnims https://github.com/JimmyHelp/JimmyAnims",
+    "GSAnimBlend https://github.com/GrandpaScout/GSAnimBlend"
+],
+"color" : "#b13cd4"
+}

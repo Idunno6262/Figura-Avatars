@@ -1,0 +1,11 @@
+{
+"name" : "Shou Toramaru",
+"description" : "Shou from the Touhou Project series. \nFirst appeared in: Touhou 12 - Undefined Fantastic Object\nCustom Items:\n•Spear over trident\n•Lantern over lanterns",
+"authors" : [
+	"Idunno",
+	"Scripts Used:",
+    "EZAnims https://github.com/JimmyHelp/JimmyAnims",
+    "GSAnimBlend https://github.com/GrandpaScout/GSAnimBlend"
+],
+"color" : "#ffce69"
+}

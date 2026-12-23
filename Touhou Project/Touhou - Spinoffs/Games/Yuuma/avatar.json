@@ -1,0 +1,11 @@
+{
+"name" : "Yuuma Toutetsu",
+"description" : "Yuuma from the Touhou Project series. \nFirst appeared in: Touhou 17.5 - Sunken Fossil World\nCustom Item:\n•Spork over swords",
+"authors" : [
+	"Idunno",
+	"Scripts Used:",
+    "EZAnims https://github.com/JimmyHelp/JimmyAnims",
+    "GSAnimBlend https://github.com/GrandpaScout/GSAnimBlend"
+],
+"color" : "#a23351"
+}

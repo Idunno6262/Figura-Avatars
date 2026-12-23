@@ -1,0 +1,11 @@
+{
+"name" : "Yuyuko Saigyouji",
+"description" : "Yuyuko from the Touhou Project series. \nFirst appeared in: Touhou 7 - Perfect Cherry Blossom\nCustom Item:\n•Fan over shield",
+"authors" : [
+	"Idunno",
+	"Scripts Used:",
+    "EZAnims https://github.com/JimmyHelp/JimmyAnims",
+    "GSAnimBlend https://github.com/GrandpaScout/GSAnimBlend"
+],
+"color" : "#ffacc1"
+}

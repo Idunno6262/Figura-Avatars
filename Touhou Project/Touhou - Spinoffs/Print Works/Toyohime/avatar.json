@@ -1,0 +1,11 @@
+{
+"name" : "Watatsuki no Toyohime",
+"description" : "Toyohime from the Touhou Project series. \nFirst appeared in: Silent Sinner in Blue",
+"authors" : [
+	"Idunno",
+	"Scripts Used:",
+    "EZAnims https://github.com/JimmyHelp/JimmyAnims",
+    "GSAnimBlend https://github.com/GrandpaScout/GSAnimBlend"
+],
+"color" : "#624392"
+}

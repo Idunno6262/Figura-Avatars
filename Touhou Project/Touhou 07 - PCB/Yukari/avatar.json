@@ -1,0 +1,11 @@
+{
+"name" : "Yukari Yakumo",
+"description" : "Yukari from the Touhou Project series. \nFirst appeared in: Touhou 7 - Perfect Cherry Blossom\nCustom Item:\n•Umbrella over shield",
+"authors" : [
+	"Idunno",
+	"Scripts Used:",
+    "EZAnims https://github.com/JimmyHelp/JimmyAnims",
+    "GSAnimBlend https://github.com/GrandpaScout/GSAnimBlend"
+],
+"color" : "#8953a5"
+}

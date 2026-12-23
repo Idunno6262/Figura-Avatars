@@ -1,0 +1,11 @@
+{
+"name" : "Shizuha Aki",
+"description" : "Shizuha from the Touhou Project series. \nFirst appeared in: Touhou 10 - Mountain of Faith",
+"authors" : [
+	"Idunno",
+	"Scripts Used:",
+    "EZAnims https://github.com/JimmyHelp/JimmyAnims",
+    "GSAnimBlend https://github.com/GrandpaScout/GSAnimBlend"
+],
+"color" : "#e00000"
+}

@@ -1,0 +1,11 @@
+{
+"name" : "Patchouli Knowledge",
+"description" : "Patchouli from the Touhou Project series. \nFirst appeared in: Touhou 6 - Embodiment of Scarlet Devil\nCustom Item:\n•Spell book over books",
+"authors" : [
+	"Idunno",
+	"Scripts Used:",
+    "EZAnims https://github.com/JimmyHelp/JimmyAnims",
+    "GSAnimBlend https://github.com/GrandpaScout/GSAnimBlend"
+],
+"color" : "#c46fa0"
+}

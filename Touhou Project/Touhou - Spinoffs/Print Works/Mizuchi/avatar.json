@@ -1,0 +1,11 @@
+{
+"name" : "Mizuchi Miyadeguchi",
+"description" : "Mizuchi from the Touhou Project series. \nFirst appeared in: Foul Detective Satori",
+"authors" : [
+	"Idunno",
+	"Scripts Used:",
+    "EZAnims https://github.com/JimmyHelp/JimmyAnims",
+    "GSAnimBlend https://github.com/GrandpaScout/GSAnimBlend"
+],
+"color" : "#78addc"
+}

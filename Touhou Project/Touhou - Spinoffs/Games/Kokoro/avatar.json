@@ -1,0 +1,11 @@
+{
+"name" : "Hata no Kokoro",
+"description" : "Kokoro from the Touhou Project series. \nFirst appeared in: Touhou 13.5 - Hopeless Masquerade\nCustom Item:\n•Glaive over swords",
+"authors" : [
+	"Idunno",
+	"Scripts Used:",
+    "EZAnims https://github.com/JimmyHelp/JimmyAnims",
+    "GSAnimBlend https://github.com/GrandpaScout/GSAnimBlend"
+],
+"color" : "#fdd4d7"
+}

@@ -1,0 +1,11 @@
+{
+"name" : "Marisa Kirisame",
+"description" : "Marisa from the Touhou Project series. \nFirst appeared in: Touhou 2 - The Story of Eastern Wonderland\nCustom Item:\n•Broom over swords",
+"authors" : [
+	"Idunno",
+	"Scripts Used:",
+    "EZAnims https://github.com/JimmyHelp/JimmyAnims",
+    "GSAnimBlend https://github.com/GrandpaScout/GSAnimBlend"
+],
+"color" : "#ea9d4a"
+}

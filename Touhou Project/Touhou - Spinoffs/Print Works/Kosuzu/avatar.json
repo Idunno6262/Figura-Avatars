@@ -1,0 +1,11 @@
+{
+"name" : "Kosuzu Motoori",
+"description" : "Kosuzu from the Touhou Project series. \nFirst appeared in: Forbidden Scrollery",
+"authors" : [
+	"Idunno",
+	"Scripts Used:",
+    "EZAnims https://github.com/JimmyHelp/JimmyAnims",
+    "GSAnimBlend https://github.com/GrandpaScout/GSAnimBlend"
+],
+"color" : "#e69378"
+}

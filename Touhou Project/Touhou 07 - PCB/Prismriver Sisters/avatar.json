@@ -1,0 +1,11 @@
+{
+"name" : "The Prismriver Sisters",
+"description" : "Lyrica, Merlin and Lunasa from the Touhou Project series. \nFirst appeared in: Touhou 7 - Perfect Cherry Blossom\nCustom Item:\n•Violin over swords\n•Keyboard over shield\n•Trumpet over goat horn",
+"authors" : [
+	"Idunno",
+	"Scripts Used:",
+    "EZAnims https://github.com/JimmyHelp/JimmyAnims",
+    "GSAnimBlend https://github.com/GrandpaScout/GSAnimBlend"
+],
+"color" : "#fd2b6b"
+}

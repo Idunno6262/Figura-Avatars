@@ -1,0 +1,11 @@
+{
+"name" : "Byakuren Hijiri",
+"description" : "Byakuren from the Touhou Project series. \nFirst appeared in: Touhou 12 - Undefined Fantastic Object\nCustom Item:\n•Scroll over books",
+"authors" : [
+	"Idunno",
+	"Scripts Used:",
+    "EZAnims https://github.com/JimmyHelp/JimmyAnims",
+    "GSAnimBlend https://github.com/GrandpaScout/GSAnimBlend"
+],
+"color" : "#9276b5"
+}

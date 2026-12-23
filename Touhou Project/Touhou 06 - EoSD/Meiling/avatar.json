@@ -1,0 +1,11 @@
+{
+"name" : "Meiling Hong",
+"description" : "Meiling from the Touhou Project series. \nFirst appeared in: Touhou 6 - Embodiment of Scarlet Devil",
+"authors" : [
+	"Idunno",
+	"Scripts Used:",
+    "EZAnims https://github.com/JimmyHelp/JimmyAnims",
+    "GSAnimBlend https://github.com/GrandpaScout/GSAnimBlend"
+],
+"color" : "#5d8151"
+}

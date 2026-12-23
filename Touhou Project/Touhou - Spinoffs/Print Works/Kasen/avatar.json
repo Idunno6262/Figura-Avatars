@@ -1,0 +1,11 @@
+{
+"name" : "Kasen Ibaraki",
+"description" : "Kasen from the Touhou Project series. \nFirst appeared in: Wild and Horned Hermit",
+"authors" : [
+	"Idunno",
+	"Scripts Used:",
+    "EZAnims https://github.com/JimmyHelp/JimmyAnims",
+    "GSAnimBlend https://github.com/GrandpaScout/GSAnimBlend"
+],
+"color" : "#a82f51"
+}

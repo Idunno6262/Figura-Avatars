@@ -1,0 +1,11 @@
+{
+"name" : "Youmu Konpaku",
+"description" : "Youmu from the Touhou Project series. \nFirst appeared in: Touhou 7 - Perfect Cherry Blossom\nCustom Item:\n•Sword over swords",
+"authors" : [
+	"Idunno",
+	"Scripts Used:",
+    "EZAnims https://github.com/JimmyHelp/JimmyAnims",
+    "GSAnimBlend https://github.com/GrandpaScout/GSAnimBlend"
+],
+"color" : "#44897b"
+}

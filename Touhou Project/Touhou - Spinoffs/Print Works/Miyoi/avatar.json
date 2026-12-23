@@ -1,0 +1,11 @@
+{
+"name" : "Miyoi Okunoda",
+"description" : "Miyoi from the Touhou Project series. \nFirst appeared in: Lotus Eaters",
+"authors" : [
+	"Idunno",
+	"Scripts Used:",
+    "EZAnims https://github.com/JimmyHelp/JimmyAnims",
+    "GSAnimBlend https://github.com/GrandpaScout/GSAnimBlend"
+],
+"color" : "#ffa8b2"
+}

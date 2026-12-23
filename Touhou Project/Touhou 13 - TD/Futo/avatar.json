@@ -1,0 +1,11 @@
+{
+"name" : "Mononobe no Futo",
+"description" : "Futo from the Touhou Project series. \nFirst appeared in: Touhou 13 - Ten Desires",
+"authors" : [
+	"Idunno",
+	"Scripts Used:",
+    "EZAnims https://github.com/JimmyHelp/JimmyAnims",
+    "GSAnimBlend https://github.com/GrandpaScout/GSAnimBlend"
+],
+"color" : "#cfdadc"
+}

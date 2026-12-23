@@ -1,0 +1,11 @@
+{
+"name" : "Kyouko Kasodani",
+"description" : "Kyouko from the Touhou Project series. \nFirst appeared in: Touhou 13 - Ten Desires\nCustom Item:\n•Broom over swords",
+"authors" : [
+	"Idunno",
+	"Scripts Used:",
+    "EZAnims https://github.com/JimmyHelp/JimmyAnims",
+    "GSAnimBlend https://github.com/GrandpaScout/GSAnimBlend"
+],
+"color" : "#40a2a4"
+}

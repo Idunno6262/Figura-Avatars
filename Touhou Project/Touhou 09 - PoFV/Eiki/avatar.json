@@ -1,0 +1,11 @@
+{
+"name" : "Eiki Shiki",
+"description" : "Eiki from the Touhou Project series. \nFirst appeared in: Touhou 9 - Phantasmagoria of Flower View\nCustom Item:\n•Rod of remorse over swords",
+"authors" : [
+	"Idunno",
+	"Scripts Used:",
+    "EZAnims https://github.com/JimmyHelp/JimmyAnims",
+    "GSAnimBlend https://github.com/GrandpaScout/GSAnimBlend"
+],
+"color" : "#2a986c"
+}
